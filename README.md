@@ -1,12 +1,14 @@
 ### About Me:
 B.S. EE-CEng, Texas State University, San Marcos
 
-- Third Year Undergraduate Student.
+- Senior Undergraduate Student
 
 Computer Engineering and Computer Science
 - **Embedded & Firmware Development:** C(Bare metal), shell, C++(Data Structs & Algorithms), Python, Rust, Assembly, Communication Interfaces (I²C, SPI, UART, GPIB)
 - **Machine Learning:** Jax, Pytorch, Deep Learning Architectures
 - **HPC:** SLURM, OpenMPI, Multithreading(basics)
+
+
 Electrical Engineering and Physics
 - **Test & Measurement:** Oscilloscopes, SMUs, and automated testing with (Kelvin Probe Measurement, Python Libraries: PyVISA & QCodes)
 - **EDA & Power Systems:** KiCad, LTspice, DC-DC converters, analog/digital interface design
